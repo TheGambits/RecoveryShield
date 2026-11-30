@@ -1,0 +1,92 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-11-29T00:00:00.000Z",
+  "disclaimer": "Recovery Shield is an AI-assisted safety and complaint preparation tool. It is NOT a law firm, police service, RBI authority, or substitute for official reporting. Always review generated text and verify accuracy before submitting on an official government or regulatory portal.",
+  "emergencyHelplines": [
+    {
+      "name": "National Cyber Crime Helpline",
+      "number": "1930",
+      "url": "https://cybercrime.gov.in"
+    },
+    {
+      "name": "Emergency Response Support System (Police)",
+      "number": "112",
+      "url": "https://digitalpolice.gov.in"
+    },
+    {
+      "name": "RBI Sachet Portal",
+      "number": "14440",
+      "url": "https://sachet.rbi.org.in"
+    },
+    {
+      "name": "Tele-MANAS Mental Health Helpline",
+      "number": "14416",
+      "url": "https://telemanas.mohfw.gov.in"
+    }
+  ],
+  "templates": [
+    {
+      "complaintType": "rbi_sachet",
+      "codePrefix": "CMP-RBI",
+      "title": "RBI Sachet Portal Complaint Draft",
+      "portalName": "RBI Sachet (sachet.rbi.org.in)",
+      "portalUrl": "https://sachet.rbi.org.in",
+      "recipientHeader": "To,\nThe Reserve Bank of India — Sachet Portal",
+      "subjectTemplate": "Complaint regarding alleged unauthorized digital lending and coercive recovery practices by {{loanAppName}}",
+      "reliefRequested": "Verification of lending authorization of the reported digital app and regulatory action against coercive recovery practices.",
+      "sectionPlaceholders": [
+        "1. RECIPIENT / AUTHORITY",
+        "2. DATE & PLACE",
+        "3. SUBJECT",
+        "4. COMPLAINANT DETAILS",
+        "5. OPPOSITE PARTY / APP / AGENT DETAILS",
+        "6. CHRONOLOGICAL FACTUAL STATEMENT",
+        "7. AVAILABLE SUPPORTING EVIDENCE",
+        "8. SPECIFIC RELIEF REQUESTED",
+        "9. DECLARATION & VERIFICATION"
+      ]
+    },
+    {
+      "complaintType": "cyber_crime",
+      "codePrefix": "CMP-CYB",
+      "title": "National Cyber Crime Portal Draft",
+      "portalName": "National Cyber Crime Portal (cybercrime.gov.in)",
+      "portalUrl": "https://cybercrime.gov.in",
+      "recipientHeader": "To,\nThe National Cyber Crime Reporting Portal / Cyber Crime Cell",
+      "subjectTemplate": "Formal complaint regarding digital intimidation, threats, and contact-shaming linked to {{loanAppName}}",
+      "reliefRequested": "Investigation of the reported phone numbers and digital handles, preservation of telecom/messaging records, and protective cyber action.",
+      "sectionPlaceholders": [
+        "1. RECIPIENT / AUTHORITY",
+        "2. DATE & PLACE",
+        "3. SUBJECT",
+        "4. COMPLAINANT DETAILS",
+        "5. OPPOSITE PARTY / APP / AGENT DETAILS",
+        "6. CHRONOLOGICAL FACTUAL STATEMENT",
+        "7. AVAILABLE SUPPORTING EVIDENCE",
+        "8. SPECIFIC RELIEF REQUESTED",
+        "9. DECLARATION & VERIFICATION"
+      ]
+    },
+    {
+      "complaintType": "police",
+      "codePrefix": "CMP-POL",
+      "title": "Local Police Station Complaint Draft",
+      "portalName": "Local Police Station / ERSS 112",
+      "portalUrl": "https://digitalpolice.gov.in",
+      "recipientHeader": "To,\nThe Station House Officer (SHO),\n[Local Police Station — To be filled]",
+      "subjectTemplate": "Written complaint regarding criminal intimidation, abusive calls, and harassment linked to {{loanAppName}}",
+      "reliefRequested": "Registration of complaint/DDR and preventive action to stop ongoing threats, extortion demands, and contact harassment.",
+      "sectionPlaceholders": [
+        "1. RECIPIENT / AUTHORITY",
+        "2. DATE & PLACE",
+        "3. SUBJECT",
+        "4. COMPLAINANT DETAILS",
+        "5. OPPOSITE PARTY / APP / AGENT DETAILS",
+        "6. CHRONOLOGICAL FACTUAL STATEMENT",
+        "7. AVAILABLE SUPPORTING EVIDENCE",
+        "8. SPECIFIC RELIEF REQUESTED",
+        "9. DECLARATION & VERIFICATION"
+      ]
+    }
+  ]
+}

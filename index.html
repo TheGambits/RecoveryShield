@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Recovery Shield — Voice-First AI Safety & Complaint Assistant</title>
+    <meta
+      name="description"
+      content="Voice-first AI safety and complaint assistance platform helping Indian borrowers document illegal loan-app harassment, organize evidence, and prepare formal complaint drafts."
+    />
+    <meta property="og:title" content="Recovery Shield — Voice-First AI Safety & Complaint Assistant" />
+    <meta
+      property="og:description"
+      content="Speak in Hindi, Hinglish, or English to document loan-app harassment, organize evidence, draft complaints for RBI Sachet, Cyber Crime & Police, and alert trusted contacts."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#111214" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="RecShield" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var pref = window.localStorage.getItem('recovery_shield_theme');
+          if (!pref) {
+            var raw = window.localStorage.getItem('recovery_shield_state_v2');
+            if (raw) {
+              var parsed = JSON.parse(raw);
+              if (parsed && parsed.preferences && parsed.preferences.theme) {
+                pref = parsed.preferences.theme;
+              }
+            }
+          }
+          if (!pref) {
+            pref = 'dark';
+          }
+          var isDark =
+            pref === 'dark' ||
+            (pref === 'system' &&
+              window.matchMedia &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+            if (meta) meta.setAttribute('content', '#111214');
+          } else {
+            if (meta) meta.setAttribute('content', '#2563EB');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F4F5F7] text-[#111827] dark:bg-[#111214] dark:text-[#F3F4F6] antialiased selection:bg-[#2563EB]/15 selection:text-[#1D4ED8] dark:selection:bg-[#3B82F6]/25 dark:selection:text-[#93C5FD] transition-colors duration-150">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

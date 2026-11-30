@@ -1,0 +1,10 @@
+{
+  "name": "Remix Recovery Shield",
+  "description": "Voice-first AI safety and complaint assistance platform helping Indian borrowers document illegal loan-app harassment, organize evidence, draft formal complaints, and alert trusted contacts safely.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
