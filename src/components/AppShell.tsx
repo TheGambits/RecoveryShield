@@ -379,7 +379,7 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
             }
           }}
           aria-label={isListening ? 'Stop voice assistant' : 'Speak to Recovery Shield'}
-          className={`btn-3d no-print fixed right-3.5 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] lg:bottom-6 z-40 min-h-[48px] px-4 rounded-full flex items-center gap-2 text-sm font-semibold ${
+          className={`btn-3d no-print fixed right-3.5 lg:right-6 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] lg:bottom-6 z-40 h-12 px-5 rounded-full inline-flex items-center gap-2 text-sm font-semibold whitespace-nowrap ${
             isListening
               ? 'bg-[#DC2626] text-white'
               : 'bg-[#2563EB] dark:bg-[#2563EB] text-white hover:bg-[#1D4ED8] dark:hover:bg-[#1D4ED8]'

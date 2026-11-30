@@ -127,7 +127,6 @@ button:not(:disabled):not(.no-3d):not([class*="underline"]):not(nav button)[clas
 a[class*="rounded-xl"][class*="min-h-"]:not(.no-3d),
 a[class*="rounded-2xl"][class*="min-h-"]:not(.no-3d),
 .btn-3d:not(:disabled) {
-  position: relative;
   transition:
     transform 140ms cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 140ms cubic-bezier(0.22, 1, 0.36, 1),
